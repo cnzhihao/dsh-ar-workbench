@@ -1,0 +1,16 @@
+This project contains third-party material under the MIT License:
+
+1. skills/dsh-doc/
+   A copy of the "dsh-doc" skill from the npm package
+   @deepseek-ai/dsh-agent-preset (version 0.3.0-rc.3).
+   Copyright (c) 2026 DeepSeek.
+   Licensed under the MIT License; the original license text is retained at
+   skills/dsh-doc/LICENSE.
+   Upstream: https://github.com/deepseek-ai/deepseek-harness
+
+The ar-workbench plugin in this repository is written for DeepSeek Harness
+(https://github.com/deepseek-ai/deepseek-harness) and is an independent,
+community project; it is not affiliated with or endorsed by DeepSeek.
+
+All other files are released under the MIT License (see ./LICENSE,
+Copyright (c) 2026 cnzhihao).

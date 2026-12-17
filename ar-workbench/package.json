@@ -1,0 +1,41 @@
+{
+  "name": "@local/ar-workbench",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "应收工作台：企业培训的应收与回款——合同→定金/尾款节点、每日导入网银流水配单核销、该催清单与承诺日提醒、客户欠款一页看清。数据只在本机。",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/cnzhihao/dsh-ar-workbench.git", "directory": "ar-workbench" },
+  "homepage": "https://github.com/cnzhihao/dsh-ar-workbench#readme",
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "ar-domain.js",
+    "ar-service.js",
+    "ar-api.js",
+    "ar-tools.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

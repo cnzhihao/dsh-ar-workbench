@@ -1,0 +1,4 @@
+- insert:
+    - id: ar-workbench
+      name: '@local/ar-workbench'
+      config: {}

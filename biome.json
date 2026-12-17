@@ -1,0 +1,14 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
+	"files": {
+		"includes": ["**/*.js", "**/*.mjs", "!**/node_modules", "!skills/**"]
+	},
+	"formatter": { "enabled": false },
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"preset": "recommended",
+			"a11y": { "noSvgWithoutTitle": "off" }
+		}
+	}
+}

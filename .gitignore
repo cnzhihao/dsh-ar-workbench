@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# dependencies & logs
+node_modules/
+*.log
+
+# local scratch from abandoned approaches
+工作台/
+.verify/

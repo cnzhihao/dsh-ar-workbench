@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Receivables workbench",
+    "description": "Accounts receivable for corporate training: contracts split into deposit and final-payment nodes, daily bank-statement import with suggested matching, a to-chase list with promised-date reminders, and one page per customer. Adds a “Receivables” entry to the sidebar; the agent can log calls and look up balances too. Data stays on this machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}
